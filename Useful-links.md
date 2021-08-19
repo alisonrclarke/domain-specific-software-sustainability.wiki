@@ -1,0 +1,12 @@
+## General Training Resources
+
+* [The Carpentries](https://carpentries.org) - teaching foundational coding and data science skills to researchers worldwide. Includes:
+  * [Software Carpentry](https://software-carpentry.org) - includes lessons such as [Version Control with git](http://swcarpentry.github.io/git-novice), as well as bash and programming skills
+  * [Data Carpentry](https://datacarpentry.org/lessons/) - includes domain-specific courses for data analysis in Ecology, Genomics, [Social Sciences](https://datacarpentry.org/lessons/#social-science-curriculum) and [Geospatial data](https://datacarpentry.org/lessons/#geospatial-curriculum)
+* [The Programming Historian](https://programminghistorian.org/en/)
+
+## GeoSpatial Training Resources
+
+* [Customizing QGIS with Python](https://courses.spatialthoughts.com/pyqgis-in-a-day.html)
+* [DataCarpentry GeoSpatial Workshop](https://datacarpentry.org/geospatial-workshop/)
+
