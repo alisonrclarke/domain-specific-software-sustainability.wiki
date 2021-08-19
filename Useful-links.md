@@ -7,6 +7,7 @@
 
 ## GeoSpatial Training Resources
 
+* [Python Foundation for Spatial Analysis](https://courses.spatialthoughts.com/python-foundation.html)
 * [Customizing QGIS with Python](https://courses.spatialthoughts.com/pyqgis-in-a-day.html)
 * [DataCarpentry GeoSpatial Workshop](https://datacarpentry.org/geospatial-workshop/)
 
