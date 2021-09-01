@@ -12,3 +12,6 @@
 * [Customizing QGIS with Python](https://courses.spatialthoughts.com/pyqgis-in-a-day.html)
 * [DataCarpentry GeoSpatial Workshop](https://datacarpentry.org/geospatial-workshop/)
 
+## Archaeology Resources
+
+* [Open Archaology Educational resources and practical guides](https://open-archaeo.info/tags/educational-resources-and-practical-guides/)
