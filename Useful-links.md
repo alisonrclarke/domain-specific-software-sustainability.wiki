@@ -5,6 +5,7 @@
   * [Data Carpentry](https://datacarpentry.org/lessons/) - includes domain-specific courses for data analysis in Ecology, Genomics, [Social Sciences](https://datacarpentry.org/lessons/#social-science-curriculum) and [Geospatial data](https://datacarpentry.org/lessons/#geospatial-curriculum)
 * [The Programming Historian](https://programminghistorian.org/en/)
 * [Good enough practices in scientific computing](https://doi.org/10.1371/journal.pcbi.1005510)
+* [Five selfish reasons to work reproducibly](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-015-0850-7)
 
 ## GeoSpatial Training Resources
 
