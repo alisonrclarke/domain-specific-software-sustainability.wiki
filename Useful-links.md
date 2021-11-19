@@ -35,3 +35,5 @@
 ## Archaeology Resources
 
 * [Open Archaology Educational resources and practical guides](https://open-archaeo.info/tags/educational-resources-and-practical-guides/)
+* [DialPast: Reproducible Quantitative Research in Archaeology: Doing Open Science Archaeology (using R)](https://osf.io/hrqnu/)
+* [ARCHY 208 A Wi 21: Introduction To Archaeological Data Science](https://canvas.uw.edu/courses/1433382)
