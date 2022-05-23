@@ -5,6 +5,7 @@
   * [Software Carpentry](https://software-carpentry.org) - includes lessons such as [Version Control with git](http://swcarpentry.github.io/git-novice), as well as bash and programming skills
   * [Data Carpentry](https://datacarpentry.org/lessons/) - includes domain-specific courses for data analysis in Ecology, Genomics, [Social Sciences](https://datacarpentry.org/lessons/#social-science-curriculum) and [Geospatial data](https://datacarpentry.org/lessons/#geospatial-curriculum)
 * [The Programming Historian](https://programminghistorian.org/en/)
+* [Data Analysis and Visualization in R for Archaologists](https://carpentries-incubator.github.io/R-archaeology-lesson/)
 
 ### Reproducibility and good practice
 * [Good enough practices in scientific computing](https://doi.org/10.1371/journal.pcbi.1005510)
@@ -30,7 +31,9 @@
 * [Python Foundation for Spatial Analysis](https://courses.spatialthoughts.com/python-foundation.html)
 * [Customizing QGIS with Python](https://courses.spatialthoughts.com/pyqgis-in-a-day.html)
 * [DataCarpentry GeoSpatial Workshop](https://datacarpentry.org/geospatial-workshop/)
+* [Course on data visualisation with R studio and QGIS](https://github.com/DCS-training/R-QGISIntegratingSpatialAnalysis)
 * [Reprodusible QGIS tool](https://github.com/alisonrclarke/domain-specific-software-sustainability/tree/main/scripts/qgis/processing_history)
+
 
 ## Archaeology Resources
 
